@@ -3,7 +3,7 @@ module github.com/retr0h/voidspan
 go 1.27.3
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/kluctl/kluctl/lib v0.0.0-20250102095521-d659f6ac0b21
 	github.com/muesli/termenv v0.16.0
 	github.com/spf13/cobra v1.10.2
